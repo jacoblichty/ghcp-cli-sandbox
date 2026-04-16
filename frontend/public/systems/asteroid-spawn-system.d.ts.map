@@ -1,0 +1,1 @@
+{"version":3,"file":"asteroid-spawn-system.d.ts","sourceRoot":"","sources":["../../src/systems/asteroid-spawn-system.ts"],"names":[],"mappings":"AAIA,OAAO,KAAK,EAAE,UAAU,EAAE,QAAQ,EAAE,MAAM,kBAAkB,CAAC;AAM7D,wBAAgB,iBAAiB,CAC/B,KAAK,EAAE,UAAU,EACjB,UAAU,EAAE,MAAM,EAClB,WAAW,EAAE,MAAM,GAClB,QAAQ,EAAE,CAiBZ"}

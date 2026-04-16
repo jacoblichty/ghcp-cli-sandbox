@@ -1,0 +1,1 @@
+{"version":3,"file":"player-movement-system.d.ts","sourceRoot":"","sources":["../../src/systems/player-movement-system.ts"],"names":[],"mappings":"AAIA,OAAO,KAAK,EAAE,UAAU,EAAE,MAAM,kBAAkB,CAAC;AAQnD,wBAAgB,oBAAoB,CAClC,IAAI,EAAE,UAAU,EAChB,aAAa,EAAE,MAAM,EACrB,UAAU,EAAE,MAAM,EAClB,WAAW,EAAE,MAAM,GAClB,IAAI,CA0BN"}

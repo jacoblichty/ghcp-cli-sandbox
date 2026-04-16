@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smash Pilot</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header role="banner">
+    <h1 class="visually-hidden">Smash Pilot</h1>
+  </header>
+
+  <main id="game-root" role="main">
+    <div id="game-container" aria-label="Game playfield">
+      <canvas id="game-canvas" tabindex="0" aria-label="Asteroids game canvas. Use arrow keys to move, Space to fire, Enter to start."></canvas>
+    </div>
+
+    <div id="session-overlay" role="dialog" aria-live="assertive" aria-modal="true">
+      <div id="overlay-content">
+        <h2 id="overlay-title">Smash Pilot</h2>
+        <p id="overlay-message">Press <kbd>Enter</kbd> to start</p>
+      </div>
+    </div>
+
+    <div id="hud" role="status" aria-live="polite">
+      <span id="hud-lives" aria-label="Lives remaining">&#9679;&#9679;&#9679;</span>
+      <span id="hud-score" aria-label="Score">0</span>
+      <span id="hud-level" aria-label="Level">Level 1</span>
+    </div>
+  </main>
+
+  <footer role="contentinfo">
+    <details id="controls-help">
+      <summary>Keyboard controls</summary>
+      <ul>
+        <li><kbd>Arrow Up</kbd> — thrust forward</li>
+        <li><kbd>Arrow Left</kbd> / <kbd>Arrow Right</kbd> — rotate ship</li>
+        <li><kbd>Space</kbd> — fire</li>
+        <li><kbd>Enter</kbd> — start / restart</li>
+      </ul>
+    </details>
+  </footer>
+
+  <script type="module" src="main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+{"version":3,"file":"session-overlay.d.ts","sourceRoot":"","sources":["../../src/ui/session-overlay.ts"],"names":[],"mappings":"AAIA,qBAAa,cAAc;IACzB,OAAO,CAAC,EAAE,CAAc;IACxB,OAAO,CAAC,OAAO,CAAc;IAC7B,OAAO,CAAC,SAAS,CAAc;;IAQ/B,SAAS,IAAI,IAAI;IAOjB,YAAY,CAAC,KAAK,EAAE,MAAM,GAAG,IAAI;IAOjC,mBAAmB,CAAC,WAAW,EAAE,MAAM,GAAG,IAAI;IAO9C,IAAI,IAAI,IAAI;CAIb"}
